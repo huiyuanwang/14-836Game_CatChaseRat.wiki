@@ -1,6 +1,8 @@
 week 1: 3.17 - 3.23
 Add another character and obstacle in my game.
 
+Status: complete
+
 week 2: 3.24 - 3.30
 Make two characters and obstacles work well.
 
