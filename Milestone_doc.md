@@ -6,6 +6,8 @@ Status: complete
 week 2: 3.24 - 3.30
 Make two characters and obstacles work well.
 
+Status: complete
+
 week 3: 3.31 - 4.6
 Add sounds and some special effects in my game.
 
