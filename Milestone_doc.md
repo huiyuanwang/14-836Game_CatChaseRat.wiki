@@ -11,6 +11,8 @@ Status: complete
 week 3: 3.31 - 4.6
 Add sounds and some special effects in my game.
 
+Status: complete
+
 week 4: 4.7 - 4.13
 Refine levels to make my game run for a long time.
 
