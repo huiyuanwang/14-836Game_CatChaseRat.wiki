@@ -16,5 +16,7 @@ Status: complete
 week 4: 4.7 - 4.13
 Refine levels to make my game run for a long time.
 
+Status: complete
+
 week 5: 4.14 - 4.20
 Debug and test.
