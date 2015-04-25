@@ -20,5 +20,6 @@ Status: complete
 
 week 5: 4.14 - 4.20
 Debug and test.
+Add some extra functions like sharing Facebook.
 
 Status: complete
